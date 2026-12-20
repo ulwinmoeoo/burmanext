@@ -115,6 +115,25 @@ h2{font-size:clamp(1.6rem,3.2vw,2.3rem);line-height:1.5;margin:8px 0 14px}
 footer{padding:40px 0;color:var(--mut);font-size:.9rem;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
+/* web3 */
+.w3-evo{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:34px}
+@media(max-width:700px){.w3-evo{grid-template-columns:1fr}}
+.evo{border:1px solid var(--line);border-radius:18px;padding:20px;background:var(--bg2)}
+.evo .en{font-size:1.5rem;font-weight:800;color:var(--mut)}
+.evo b{display:block;margin:2px 0 4px}
+.evo p{margin:0;color:var(--mut);font-size:.9rem}
+.evo.now{border-color:color-mix(in srgb,var(--jade) 60%,var(--line));
+  background:linear-gradient(160deg,color-mix(in srgb,var(--jade) 14%,var(--bg2)),var(--bg2))}
+.evo.now .en{background:linear-gradient(90deg,var(--gold),var(--jade));-webkit-background-clip:text;background-clip:text;color:transparent}
+.w3-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:900px){.w3-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.w3-grid{grid-template-columns:1fr}}
+.warn{margin-top:22px;display:flex;gap:16px;align-items:flex-start;border-radius:18px;padding:20px 22px;
+  border:1px solid color-mix(in srgb,var(--ruby) 55%,var(--line));background:color-mix(in srgb,var(--ruby) 9%,var(--bg))}
+.warn .ico{flex:none;margin:0;background:color-mix(in srgb,var(--ruby) 18%,transparent)}
+.warn h3{margin:0 0 4px;font-size:1.05rem;color:#ff9b88}
+.warn ul{margin:0;padding-left:1.1em;color:var(--mut);font-size:.95rem}
+
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
@@ -130,6 +149,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     </a>
     <ul>
       <li><a href="#services">ဝန်ဆောင်မှု</a></li>
+      <li><a href="#web3">Web3</a></li>
       <li><a href="#how">လုပ်ဆောင်ပုံ</a></li>
       <li><a href="#contact">ဆက်သွယ်ရန်</a></li>
     </ul>
@@ -189,6 +209,36 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <div class="reveal"><b class="en" data-count="15">0</b><span>မိနစ်အတွင်း ငွေရောက်</span></div>
     <div class="reveal"><b class="en" data-count="6">0</b><span>ဝန်ဆောင်မှု အမျိုးအစား</span></div>
     <div class="reveal"><b class="en">24/7</b><span>အချိန်မရွေး ဆက်သွယ်</span></div>
+  </div>
+</section>
+
+<section id="web3">
+  <div class="wrap">
+    <div class="kicker en">Web3 &amp; Crypto</div>
+    <h2 class="reveal">Web3 ဆိုတာ ဘာလဲ?</h2>
+    <p class="sub reveal">Blockchain နည်းပညာပေါ်မှာ တည်ဆောက်ထားတဲ့ အင်တာနက်ရဲ့ နောက်မျိုးဆက်ပါ။ သင့်ဒေတာ၊ သင့်ငွေကို ကုမ္ပဏီကြီးတွေ မဟုတ်ဘဲ <b style="color:var(--ink)">သင်ကိုယ်တိုင်</b> ပိုင်ဆိုင်ထိန်းချုပ်နိုင်ပါတယ်။</p>
+    <div class="w3-evo">
+      <div class="evo reveal"><span class="en">Web1</span><b>ဖတ်ရုံ</b><p>ပြင်လို့မရတဲ့ ရိုးရိုး ဝက်ဘ်ဆိုက်တွေ</p></div>
+      <div class="evo reveal"><span class="en">Web2</span><b>ဖတ် + ရေး</b><p>Facebook, YouTube — ဒေတာကို ကုမ္ပဏီက ပိုင်</p></div>
+      <div class="evo now reveal"><span class="en">Web3</span><b>ဖတ် + ရေး + ပိုင်</b><p>Wallet, Crypto, DeFi — ကိုယ့်ပစ္စည်း ကိုယ်ပိုင်</p></div>
+    </div>
+    <div class="w3-grid">
+      <article class="card reveal"><div class="ico">⛓️</div><h3>Blockchain</h3><p>ဘယ်သူမှ တစ်ဦးတည်း ထိန်းချုပ်လို့မရတဲ့ ပွင့်လင်းမြင်သာသော မှတ်တမ်း။</p></article>
+      <article class="card reveal"><div class="ico">👛</div><h3>Wallet</h3><p>Trust Wallet, MetaMask လို wallet က သင့်ဒစ်ဂျစ်တယ် အိတ်ကပ်ပါ။</p></article>
+      <article class="card reveal"><div class="ico">💵</div><h3>USDT</h3><p>ဒေါ်လာနဲ့ တန်ဖိုးတူ stablecoin — နိုင်ငံခြားငွေလွှဲ မြန်ဆန်သက်သာ။</p></article>
+      <article class="card reveal"><div class="ico">📜</div><h3>Smart Contract</h3><p>ကြားလူမလိုဘဲ အလိုအလျောက် အလုပ်လုပ်တဲ့ ဒစ်ဂျစ်တယ် စာချုပ်။</p></article>
+    </div>
+    <div class="warn reveal">
+      <div class="ico">⚠️</div>
+      <div>
+        <h3>လုံခြုံရေး သတိပေးချက်</h3>
+        <ul>
+          <li><b style="color:var(--ink)">Seed phrase (စကားလုံး ၁၂ လုံး)</b> ကို ဘယ်သူ့ကိုမှ မပေးပါနဲ့ — Burmanext ကလည်း ဘယ်တော့မှ မတောင်းပါ။</li>
+          <li>"အမြတ်အာမခံ" ပြောတဲ့ investment တွေဟာ အများစု လိမ်လည်မှု ဖြစ်တတ်ပါတယ်။</li>
+          <li>ငွေမလွှဲခင် wallet address ကို နှစ်ခါ စစ်ပါ — မှားလွှဲရင် ပြန်ယူလို့ မရပါ။</li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
